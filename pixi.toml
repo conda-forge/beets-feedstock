@@ -38,15 +38,15 @@ description = "List contents of all packages found in rattler-build build direct
 [feature.build.tasks.build]
 cmd = "rattler-build build --recipe recipe"
 description = "Build beets-feedstock directly (without setup scripts), no particular variant specified"
-[feature.build.tasks."build-linux_64_numpy_min2.0.2python_max3.13python_min3.10"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_min2.0.2python_max3.13python_min3.10.yaml "
-description = "Build beets-feedstock with variant linux_64_numpy_min2.0.2python_max3.13python_min3.10 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_numpy_min2.0.2python_max3.13python_min3.10"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_min2.0.2python_max3.13python_min3.10.yaml "
-description = "Debug beets-feedstock with variant linux_64_numpy_min2.0.2python_max3.13python_min3.10 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_numpy_min2.0.2python_max3.13python_min3.10"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_min2.0.2python_max3.13python_min3.10.yaml"
-description = "List contents of beets-feedstock packages built for variant linux_64_numpy_min2.0.2python_max3.13python_min3.10"
+[feature.build.tasks."build-linux_64_numpy_min2.0.2python_max3.13python_min3.11.5"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_min2.0.2python_max3.13python_min3.11.5.yaml "
+description = "Build beets-feedstock with variant linux_64_numpy_min2.0.2python_max3.13python_min3.11.5 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_numpy_min2.0.2python_max3.13python_min3.11.5"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_numpy_min2.0.2python_max3.13python_min3.11.5.yaml "
+description = "Debug beets-feedstock with variant linux_64_numpy_min2.0.2python_max3.13python_min3.11.5 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_numpy_min2.0.2python_max3.13python_min3.11.5"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_numpy_min2.0.2python_max3.13python_min3.11.5.yaml"
+description = "List contents of beets-feedstock packages built for variant linux_64_numpy_min2.0.2python_max3.13python_min3.11.5"
 [feature.build.tasks."build-linux_64_numpy_min2.3.5python_max3.15python_min3.13"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_numpy_min2.3.5python_max3.15python_min3.13.yaml "
 description = "Build beets-feedstock with variant linux_64_numpy_min2.3.5python_max3.15python_min3.13 directly (without setup scripts)"
